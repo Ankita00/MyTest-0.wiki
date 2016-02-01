@@ -8,9 +8,9 @@ Vyguata is an ERP system developed to manage intra organization resources and ac
 **API Gateway:**  nginx <br>
 **Database:** Postgres 9.X <br>
 **JDK:** 1.8 <br>
-*Wildfly:      9 <br>
+**Wildfly:** 9 <br>
 
-The application currently has the following modules for Phase I, targeted to release in April 1st week, end of Quarter I:
-1. Core EMS (Employee Management System)
-2. User Module
-3. Resource Utilization 
+The application currently has the following modules for Phase I, targeted to release in April 1st week, end of Quarter I:<br>
+1. Core EMS (Employee Management System)<br>
+2. User Module <br>
+3. Resource Utilization <br>
